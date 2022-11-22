@@ -1,1 +1,1 @@
-Copyright (c) Tigerbotics and it's members.
+TigerLib is created by Tigerbotics 7125.
