@@ -47,7 +47,7 @@ We will create a trigger that disables our arm triggers when we need to run the 
 Climber climbSubsystem = new Climber();
 Trigger climb = xbox.x();
 // Create a Trigger using a lambda expression, to trigger when the climber is not running.
-Trigger climbNotRunning = new Trigger(climbSubsystem::isRunning).not();
+Trigger climbNotRunning = new Trigger(climbSubsystem.climbCmd().isFinished()).activate(ActivationCondition.ON_RISING);
 
 // create an anonymous command that disables / enables the group.
 // note that a trigger can trigger more than one command.
