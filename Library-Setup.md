@@ -1,5 +1,3 @@
-# Library Setup
-
 Some classes inside TigerLib require initial setup, or periodic updates, thankfully TigerLib provides a simple way to do this in just two methods added to your main `TimedRobot` class.
 
 ## Library Initialization
